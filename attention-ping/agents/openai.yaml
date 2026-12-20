@@ -1,0 +1,4 @@
+interface:
+  display_name: "Attention Ping"
+  short_description: "Get task-specific alerts for results and decisions"
+  default_prompt: "Use $attention-ping to name the task when work finishes or you need my input."
